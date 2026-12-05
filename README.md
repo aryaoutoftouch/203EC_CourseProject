@@ -1,5 +1,16 @@
 # Learnable Spectral Transfer Functions for Image Denoising
 
+
+| Field | Detail |
+| :--- | :--- |
+| Project Name | Learnable Spectral Transfer Functions for Image Denoising: A Frequency-Domain LTI Systems Perspective vs. Spatial FIR and Ideal Low-Pass Filtering |
+| Done By | Arya H. Raval |
+| ID Number | 25EC415 |
+| Department | Electronics and Communication Engineering |
+| Year of Study | 2nd Year (3rd Semester) |
+| Subject | 203EC: Signals and Systems |
+
+
 A frequency-domain LTI systems perspective, compared with spatial FIR and ideal low-pass filtering.
 
 This repository compares three two-dimensional linear filters for removing additive Gaussian noise from MNIST digits: a learnable frequency response (the spectral filter), a learnable 15 x 15 spatial FIR filter, and an ideal low-pass filter (ILPF) with a tuned cutoff. Besides PSNR, MSE and SSIM, the code verifies linearity, shift invariance, BIBO stability, DC gain, cutoff frequency and energy gain from each system's impulse and frequency response. It was written for a Signals and Systems course project.
